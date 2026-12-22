@@ -1,7 +1,7 @@
 {
   "name": "re8ch",
   "displayName": "Re8ch",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Sign in with a Re8ch tenant or Re8ch Admin account and use only the services and platform tools authorized for that session.",
   "author": {
     "name": "RE8CH",
