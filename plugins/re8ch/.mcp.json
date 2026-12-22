@@ -3,6 +3,10 @@
     "re8ch": {
       "type": "http",
       "url": "https://tools.service.re8ch.com/tenant-native/mcp"
+    },
+    "biziops-catalog": {
+      "type": "http",
+      "url": "https://db-rw.re8ch.com/catalog/v1/mcp"
     }
   }
 }

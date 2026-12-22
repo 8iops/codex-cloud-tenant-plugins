@@ -25,14 +25,28 @@ def test_marketplace_exposes_exactly_one_generic_tenant_plugin():
     ]
 
 
-def test_tenant_plugin_uses_the_single_identity_scoped_endpoint():
+def test_tenant_plugin_uses_identity_scoped_endpoints():
     manifest = read_json(PLUGIN / ".codex-plugin/plugin.json")
     mcp = read_json(PLUGIN / ".mcp.json")
     assert manifest["name"] == "re8ch-tenant"
-    assert manifest["version"] == "0.3.0"
+    assert manifest["version"] == "0.4.0"
     assert manifest["interface"]["displayName"] == "Re8ch"
     assert mcp == {
         "mcpServers": {
+            "biziops-catalog": {
+                "type": "http",
+                "url": "https://db-rw.re8ch.com/catalog/v1/mcp",
+                "oauth_resource": "https://db-rw.re8ch.com/catalog/v1/mcp",
+                "scopes": [
+                    "openid",
+                    "profile",
+                    "email",
+                    "offline_access"
+                ],
+                "oauth": {
+                    "scopes": "openid profile email offline_access"
+                }
+            },
             "re8ch-tenant": {
                 "type": "http",
                 "url": "https://tools.service.re8ch.com/tenant-native/mcp",
@@ -85,9 +99,13 @@ def test_claude_plugin_uses_same_identity_scoped_endpoint_and_two_org_boundary()
     skill = (CLAUDE_PLUGIN / "skills/re8ch/SKILL.md").read_text()
 
     assert manifest["name"] == "re8ch"
-    assert manifest["version"] == "0.1.1"
+    assert manifest["version"] == "0.2.0"
     assert mcp == {
         "mcpServers": {
+            "biziops-catalog": {
+                "type": "http",
+                "url": "https://db-rw.re8ch.com/catalog/v1/mcp"
+            },
             "re8ch": {
                 "type": "http",
                 "url": "https://tools.service.re8ch.com/tenant-native/mcp",

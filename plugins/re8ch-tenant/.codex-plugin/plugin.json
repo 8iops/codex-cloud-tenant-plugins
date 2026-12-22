@@ -1,6 +1,6 @@
 {
   "name": "re8ch-tenant",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "One RE8CH connection for tenant capabilities, reviewed dynamic workflows, and platform tools available to the authenticated Admin session.",
   "author": {
     "name": "RE8CH",

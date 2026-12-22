@@ -13,6 +13,20 @@
       "oauth": {
         "scopes": "openid profile email offline_access"
       }
+    },
+    "biziops-catalog": {
+      "type": "http",
+      "url": "https://db-rw.re8ch.com/catalog/v1/mcp",
+      "oauth_resource": "https://db-rw.re8ch.com/catalog/v1/mcp",
+      "scopes": [
+        "openid",
+        "profile",
+        "email",
+        "offline_access"
+      ],
+      "oauth": {
+        "scopes": "openid profile email offline_access"
+      }
     }
   }
 }

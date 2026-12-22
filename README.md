@@ -4,8 +4,7 @@ Public Codex Marketplace for tenant-scoped RE8CH cloud services. The repository
 is intentionally anonymous-readable so Codex can discover and update the plugin
 before a tenant signs in.
 
-Repository visibility does not grant cloud access. The plugin connects to an
-OAuth-protected public MCP endpoint. Supabase Identity handles login, and the MCP
+Repository visibility does not grant cloud access. The plugin connects to OAuth-protected MCP endpoints. Supabase Identity handles login, and the MCP
 authorization layer maps the stable OIDC subject to exactly one tenant and its
 quota.
 
@@ -15,6 +14,7 @@ quota.
 - Git source: `https://github.com/re8ch-ai/codex-cloud-tenant-plugins.git`
 - Tenant package: `re8ch-tenant`
 - MCP resource: `https://tools.service.re8ch.com/tenant-native/mcp`
+- Catalog OpenAPI via MCP: `https://db-rw.re8ch.com/catalog/v1/mcp`
 - OIDC issuer: `https://db-rw.re8ch.com/auth/v1`
 
 The marketplace intentionally exposes one generic tenant package. Registry,

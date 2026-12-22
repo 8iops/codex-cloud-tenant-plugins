@@ -18,7 +18,7 @@ permissions from the login session. A reviewer account can use a dedicated
 sample tenant; it does not change the connection or grant access to another
 tenant.
 
-The plugin connects to `https://tools.service.re8ch.com/tenant-native/mcp`.
+Catalog requests use `https://db-rw.re8ch.com/catalog/v1/mcp` with UserHub OAuth. Other tenant requests use `https://tools.service.re8ch.com/tenant-native/mcp`.
 Authentication uses the RE8CH identity service. Requests and tool results are
 sent to this RE8CH server to provide the requested operation. Installers must
 have a RE8CH account with the appropriate tenant grants. The public plugin
